@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="banner.png" width="100%" alt="SemiMC Banner" />
+  <!-- <img src="banner.png" width="100%" alt="SemiMC Banner" /> -->
 </p>
 
 <h1 align="center">SemiMC.pl — Official Development & Infrastructure</h1>
